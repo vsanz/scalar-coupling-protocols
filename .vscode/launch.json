@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run simulations",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/simulate_revision.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Run convergence checks",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/validate_convergence.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "clock_final_R": [
+    0.9975427104067142,
+    0.9975427104067142
+  ],
+  "clock_absolute_difference": 0.0,
+  "ring_winding_mismatches": 0,
+  "ring_max_R_difference": 1.4922178575627054e-05,
+  "ring_max_Cb_difference": 1.2235514268432723e-08,
+  "stochastic_backloaded_final_v2_dt_0.01": 0.013004167073161791,
+  "stochastic_backloaded_final_v2_dt_0.005": 0.012966169205535415,
+  "stochastic_backloaded_relative_step_difference": 0.0029305392382319773
+}

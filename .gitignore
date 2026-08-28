@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Matplotlib and operating-system files
+.matplotlib/
+.DS_Store
+Thumbs.db
+
+# Local quality-assurance renders
+tmp/

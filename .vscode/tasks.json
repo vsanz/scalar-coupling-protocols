@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Regenerate numerical figures",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": ["simulate_revision.py"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "problemMatcher": []
+    },
+    {
+      "label": "Run convergence checks",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": ["validate_convergence.py"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "problemMatcher": []
+    },
+    {
+      "label": "Run all reproducibility checks",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "Regenerate numerical figures",
+        "Run convergence checks"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
